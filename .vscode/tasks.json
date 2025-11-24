@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build with big stack",
+      "type": "process",
+      "command": "gcc",
+      "args": [
+        "integrated.c",
+        "-o",
+        "integrated.exe",
+        "-Wl,--stack=1073741824"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
+
+
+
